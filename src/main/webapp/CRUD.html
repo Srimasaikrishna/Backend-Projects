@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD Home</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(120deg, #f0fff4, #e0f7fa);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background-color: rgba(255, 255, 255, 0.92); /* Slightly transparent white */
+      padding: 78px 104px; /* ✅ Increased padding (30% more) */
+      border-radius: 25px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 624px; /* ✅ Increased width by 30% (from 480px) */
+    }
+
+    .container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    h1 {
+      color: #2f4f4f;
+      font-size: 34px;
+      margin-bottom: 35px;
+      border-bottom: 2px solid #28a745;
+      padding-bottom: 10px;
+      display: inline-block;
+    }
+
+    a {
+      display: block;
+      margin: 18px auto;
+      padding: 16px 30px;
+      width: 85%;
+      text-decoration: none;
+      font-size: 19px;
+      color: #fff;
+      background-color: #28a745;
+      border: 2px solid #28a745;
+      border-radius: 10px;
+      transition: all 0.3s ease-in-out;
+    }
+
+    a:hover {
+      background-color: #ffc107;
+      border-color: #ffc107;
+      color: #000;
+      transform: scale(1.06);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome</h1>
+    <a href="Insert.html">Insert</a>
+    <a href="Retrive.html">Retrieve</a>
+    <a href="Delete.html">Delete</a>
+    <a href="Update.html">Update</a>
+  </div>
+</body>
+</html>
